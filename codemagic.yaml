@@ -46,8 +46,8 @@ workflows:
       - /tmp/xcodebuild_logs/*.log
       - $HOME/Library/Developer/Xcode/DerivedData/**/Logs/Build/*.xcactivitylog
 
-    integrations:
-  app_store_connect: "SNG TRUST CODEMAGIC"
+        integrations:
+      app_store_connect: "SNG TRUST CODEMAGIC"
 
     publishing:
       app_store_connect:
