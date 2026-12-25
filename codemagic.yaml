@@ -45,8 +45,7 @@ workflows:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
       - $HOME/Library/Developer/Xcode/DerivedData/**/Logs/Build/*.xcactivitylog
-
-        integrations:
+    integrations:
       app_store_connect: "SNG TRUST CODEMAGIC"
 
     publishing:
